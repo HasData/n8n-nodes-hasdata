@@ -2,7 +2,9 @@
 
 This is an n8n community node. It lets you use [HasData](https://hasdata.com) in your n8n workflows.
 
-HasData is a powerful web scraping API that provides access to various search engines and website data through easy-to-use endpoints. It handles proxies, browsers, and CAPTCHAs so you can focus on the data you need.
+HasData is a web scraping API for high-volume structured data, with [ready APIs for more than 30 sources](https://hasdata.com/apis/?utm_source=github&utm_medium=syndication&utm_campaign=n8n-nodes-hasdata&utm_content=readme-link) under one key. Each operation of the node calls one of those APIs with the key you save in n8n credentials.
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=n8n-nodes-hasdata&utm_content=readme-link) · [API documentation](https://docs.hasdata.com/quickstart?utm_source=github&utm_medium=syndication&utm_campaign=n8n-nodes-hasdata&utm_content=readme-link)
 
 [Installation](#installation)  
 [Operations](#operations)  
